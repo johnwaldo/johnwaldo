@@ -1,7 +1,7 @@
 {
   "schema": "aidevops.repo-metrics.v1",
   "schema_version": 1,
-  "generated_at": "2026-10-18T22:41:33Z",
+  "generated_at": "2026-12-20T19:11:08Z",
   "tool": {
     "name": "aidevops repo-metrics",
     "version": "1.0.0"
@@ -11,11 +11,11 @@
     "slug": "johnwaldo/johnwaldo"
   },
   "summary": {
-    "source_files": 1,
-    "code": 84,
-    "comments": 0,
-    "blanks": 29,
-    "languages": 1,
+    "source_files": 2,
+    "code": 107,
+    "comments": 32,
+    "blanks": 33,
+    "languages": 2,
     "dependencies": 0
   },
   "languages": [
@@ -25,8 +25,17 @@
       "code": 84,
       "comments": 0,
       "blanks": 29,
-      "percentage": 100.0,
+      "percentage": 78.5,
       "color": "#083fa1"
+    },
+    {
+      "name": "YAML",
+      "files": 1,
+      "code": 23,
+      "comments": 32,
+      "blanks": 4,
+      "percentage": 21.5,
+      "color": "#cb171e"
     }
   ],
   "dependencies": {
