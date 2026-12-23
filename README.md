@@ -24,7 +24,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 15.7h | 23.2h | 85.5h | /Users/justin1200h* |
+| Screen time (Mac) | 15.7h | 23.2h | 85.5h | * |
 | Interactive human attention | 0.4h | 0.8h | 2.9h | 301.0h |
 | Interactive AI generation | 0.3h | 3.2h | 4.3h | 276.1h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 8.3h |
